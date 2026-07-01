@@ -1,0 +1,11 @@
+import numpy as np
+#number from 1 to 20 with step(1)
+print("Number from 1 to 20:")
+a1=np.arange(0,21,1)
+print(a1)
+print("Even number from 10 to 50:")
+a2=np.arange(10,51,2)
+print(a2)
+print("Numbers from 5 to 100 with step 5:")
+a3=np.arange(5,101,5)
+print(a3)
